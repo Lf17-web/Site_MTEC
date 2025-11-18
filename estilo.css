@@ -1,0 +1,527 @@
+:root {
+  --blue-900: #023e8a;
+  --blue-700: #0077b6;
+  --aqua: #48cae4;
+  --sand: #f6f1ea;
+  --dark: #032b43;
+  --glass: rgba(255, 255, 255, 0.06);
+  --radius: 14px;
+  --maxw: 1100px;
+  --gap: clamp(12px, 2vw, 28px);
+  --flow: 1.5rem;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+* {
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--sand), #e8f6ff 60%);
+  color: #033048;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.45;
+  padding: clamp(12px, 2vw, 28px);
+  display: flex;
+  justify-content: center;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--maxw)
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap);
+  padding: 12px 4px;
+  margin-bottom: var(--flow);
+}
+
+.brand {
+  display: flex;
+  align-content: center;
+}
+
+.titulo {
+  font-size: 7vh;
+}
+
+nav a {
+  margin-left: 14px;
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 600
+}
+
+.hero {
+  background: linear-gradient(180deg, rgba(4, 51, 79, 0.08), rgba(3, 46, 71, 0.02));
+  padding: 24px;
+  border-radius: var(--radius);
+  display: grid;
+  height: 50vh;
+  grid-template-columns: 1fr 360px;
+  gap: clamp(14px, 3vw, 28px);
+  align-items: center
+}
+
+.hero h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 0;
+  color: var(--blue-900)
+}
+
+.hero p {
+  margin-top: 8px;
+  color: var(--dark)
+}
+
+.hero-cta>a {
+  margin-top: 1vh;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--blue-700);
+  color: white;
+  text-decoration: none;
+  font-weight: 700
+}
+
+.btn2 {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgb(6, 6, 84);
+  color: white;
+  text-decoration: none;
+  font-weight: 700
+}
+
+.btn:hover {
+  background-color: rgb(56, 93, 226);
+}
+
+.btn:active {
+  background-color: black;
+}
+
+.hero-visual {
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #bfe9ff, #66d6ff);
+  height: 220px;
+  display: grid;
+  place-items: center
+}
+
+#historia,
+#ecosistemas,
+#cultura,
+#sustentabilidade,
+#curiosidades,
+#educacao,
+#introducao {
+  margin-top: 40vh;
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--gap);
+  margin-top: var(--flow)
+}
+
+main {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(2, 46, 71, 0.06)
+}
+
+aside {
+  padding: 16px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #f8fffd, #eafcff);
+  height: max-content
+}
+
+section {
+  margin-bottom: 18px
+}
+
+h2 {
+  margin: 0 0 8px 0;
+  color: var(--blue-900)
+}
+
+.card {
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #ffffff, #f7fbff);
+  box-shadow: 0 4px 12px rgba(2, 46, 71, 0.04);
+}
+
+ul.check {
+  padding-left: 18px
+}
+
+.fact {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start
+}
+
+.badge {
+  background: var(--aqua);
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #003049
+}
+
+
+.quiz {
+  display: grid;
+  gap: 10px
+}
+
+.quiz button {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: var(--glass);
+  cursor: pointer
+}
+
+footer {
+  margin-top: 18px;
+  text-align: center;
+  color: #0b3b4a;
+  font-size: 14px
+}
+
+@media (max-width:900px) {
+  .hero {
+    grid-template-columns: 1fr
+  }
+
+  .grid {
+    grid-template-columns: 1fr
+  }
+
+  nav a {
+    display: none
+  }
+}
+
+#equipe {
+  display: flex;
+  justify-content: space-around;
+}
+
+.integrante>h3 {
+  text-align: center;
+}
+
+#quiz {
+  text-decoration: none;
+  color: rgb(194, 201, 212);
+}
+
+#quiz:hover {
+  color: rgb(0, 0, 0);
+}
+
+#quiz:active {
+  color: red;
+}
+
+#historia {
+  padding: 2rem 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #04263a;
+}
+
+#historia h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+#historia .card {
+  background: linear-gradient(180deg, rgba(240, 249, 255, 0.9), rgba(225, 242, 250, 0.85));
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(3, 45, 68, 0.12);
+  padding: 1.6rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+#historia .intro p {
+  line-height: 1.6;
+  margin: 0.4rem 0 0;
+}
+
+#historia .timeline h3,
+#historia .themes h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  color: #014a63;
+}
+
+#historia .timeline ul,
+#historia .themes ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+}
+
+#historia .timeline li,
+#historia .themes li {
+  position: relative;
+  padding-left: 1.2rem;
+  margin-bottom: 0.7rem;
+  line-height: 1.45;
+}
+
+
+#historia .timeline li::before,
+#historia .themes li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00a3c4, #006b8f);
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+}
+
+
+#historia .quote {
+  border-left: 3px solid rgba(0, 123, 150, 0.12);
+  padding-left: 0.9rem;
+  font-style: italic;
+  color: #06425a;
+}
+
+
+#historia .further p {
+  font-size: 0.95rem;
+  margin: 0;
+  color: #034b63;
+}
+
+
+@media (min-width: 768px) {
+  #historia .card {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.6rem;
+  }
+
+  #historia .timeline {
+    grid-column: 1 / 3;
+  }
+
+  #historia .further {
+    grid-column: 1 / 3;
+  }
+}
+
+#ecosistemas {
+  padding: 2rem 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #04263a;
+}
+
+#ecosistemas h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+
+#ecosistemas .card {
+  background: linear-gradient(180deg, rgba(240, 249, 255, 0.9), rgba(225, 242, 250, 0.85));
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(3, 45, 68, 0.12);
+  padding: 1.6rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+#ecosistemas .types ul,
+#ecosistemas .features ul,
+#ecosistemas .threats ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+}
+
+#ecosistemas .types li,
+#ecosistemas .features li,
+#ecosistemas .threats li {
+  position: relative;
+  padding-left: 1.2rem;
+  margin-bottom: 0.7rem;
+  line-height: 1.45;
+}
+
+#ecosistemas .types li::before,
+#ecosistemas .features li::before,
+#ecosistemas .threats li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00a3c4, #006b8f);
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+}
+
+#ecosistemas .quote {
+  border-left: 3px solid rgba(0, 123, 150, 0.12);
+  padding-left: 0.9rem;
+  font-style: italic;
+}
+
+@media (min-width: 768px) {
+  #ecosistemas .card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #ecosistemas .quote,
+  #ecosistemas .further {
+    grid-column: 1 / 3;
+  }
+}
+
+.img-block {
+  width: 100%;
+  border-radius: 10px;
+  margin: .5rem 0 1rem;
+  display: block;
+}
+
+h2 {
+  text-align: center;
+}
+
+section {
+  margin: 40px 0;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #004c6d;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+  max-width: 900px;
+  margin: auto;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.18);
+}
+
+.card-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.descricao {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+.quiz-btn {
+  padding: 12px 18px;
+  display: inline-block;
+  background: #0077b6;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.25s;
+}
+
+.quiz-btn:hover {
+  background: #0096c7;
+  transform: scale(1.05);
+}
+
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-label {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.radios label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+  font-size: 1rem;
+}
+
+.textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  resize: vertical;
+  font-size: 1rem;
+}
+
+.btn-enviar {
+  width: 150px;
+  padding: 10px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  background: #00b4d8;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-enviar:hover {
+  background: #0077b6;
+  transform: scale(1.05);
+}
